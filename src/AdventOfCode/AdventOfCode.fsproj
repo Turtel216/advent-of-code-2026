@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AdventOfCode</RootNamespace>
+  </PropertyGroup>
+
+  <!-- F# compiles files in order: helpers first, then days, then the runner. -->
+  <ItemGroup>
+    <Compile Include="Common/Input.fs" />
+    <Compile Include="Common/Grid.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Days/Day01.fs" />
+    <!-- new-day: insert above -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Runner.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>

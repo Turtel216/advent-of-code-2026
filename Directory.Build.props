@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <!-- Warnings stay warnings while hacking locally, but fail the build on CI (GitHub Actions sets CI=true). -->
+    <TreatWarningsAsErrors Condition="'$(CI)' == 'true'">true</TreatWarningsAsErrors>
+    <!-- FS3370: allow the classic `arr.[i]` indexer syntax without a warning -->
+    <NoWarn>$(NoWarn);FS3370</NoWarn>
+    <!-- Extra compiler check: warn about unused variables -->
+    <OtherFlags>$(OtherFlags) --warnon:1182</OtherFlags>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+.ionide/
+
+# Puzzle inputs are personal and must not be shared publicly
+# (https://adventofcode.com/2026/about). Only the folder is kept.
+inputs/*
+!inputs/.gitkeep
+
+# Local secrets
+.env

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- xUnit v3 test projects are executables, run via Microsoft.Testing.Platform (see global.json) -->
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="CommonTests.fs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Day01Tests.fs" />
+    <!-- new-day: insert above -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" Version="4.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/AdventOfCode/AdventOfCode.fsproj" />
+  </ItemGroup>
+
+</Project>

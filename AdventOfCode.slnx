@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AdventOfCode/AdventOfCode.fsproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AdventOfCode.Tests/AdventOfCode.Tests.fsproj" />
+  </Folder>
+</Solution>
