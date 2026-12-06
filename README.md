@@ -8,7 +8,12 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 | --: | ------ | :----: | :----: | -------- |
-| 1   | [Day 1](https://adventofcode.com/2026/day/1) |   |   | [Day01.fs](src/AdventOfCode/Days/Day01.fs) |
+| 1   | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Day01.fs](src/AdventOfCode/Days/Day01.fs) |
+| 2   | [Day 2](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [Day02.fs](src/AdventOfCode/Days/Day02.fs) |
+| 3   | [Day 3](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | [Day03.fs](src/AdventOfCode/Days/Day03.fs) |
+| 4   | [Day 4](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [Day04.fs](src/AdventOfCode/Days/Day04.fs) |
+| 5   | [Day 5](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [Day05.fs](src/AdventOfCode/Days/Day05.fs) |
+| 6   | [Day 6](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [Day06.fs](src/AdventOfCode/Days/Day06.fs) |
 
 ## Project layout
 
