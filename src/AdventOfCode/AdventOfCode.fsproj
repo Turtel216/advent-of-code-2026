@@ -19,6 +19,7 @@
     <Compile Include="Days/Day05.fs" />
     <Compile Include="Days/Day06.fs" />
     <Compile Include="Days/Day07.fs" />
+    <Compile Include="Days/Day08.fs" />
     <!-- new-day: insert above -->
   </ItemGroup>
 
