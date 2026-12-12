@@ -18,6 +18,8 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in
 | 8   | [Day 8](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Day08.fs](src/AdventOfCode/Days/Day08.fs) |
 | 9   | [Day 9](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Day09.fs](src/AdventOfCode/Days/Day09.fs) |
 | 10  | [Day 10](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [Day10.fs](src/AdventOfCode/Days/Day10.fs) |
+| 11  | [Day 11](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ | [Day11.fs](src/AdventOfCode/Days/Day11.fs) |
+| 12  | [Day 12](https://adventofcode.com/2026/day/12) | ⭐ | :) | [Day12.fs](src/AdventOfCode/Days/Day12.fs) |
 
 ## Project layout
 

@@ -20,6 +20,8 @@
     <Compile Include="Day08Tests.fs" />
     <Compile Include="Day09Tests.fs" />
     <Compile Include="Day10Tests.fs" />
+    <Compile Include="Day11Tests.fs" />
+    <Compile Include="Day12Tests.fs" />
     <!-- new-day: insert above -->
   </ItemGroup>
 
